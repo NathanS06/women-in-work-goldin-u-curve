@@ -1,0 +1,8 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*_files/
+.quarto/
+.DS_Store
