@@ -1,5 +1,5 @@
 # Women at work: does Goldin's U-curve hold in the data?
-https://nathans06.github.io/women-in-work-goldin-u-curve/group_project_women_at_work_group5.html
+
 Group project in the course *Data Handling: Import, Cleaning and Visualisation* (University of St.Gallen, Fall 2026).
 **Group:** Jan Schwenninger, Noah Mounir, Nathan Steiner, Janis Haumüller, Lukas Iten.
 
